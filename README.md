@@ -14,7 +14,7 @@
 
 - 🌱 I’m currently learning **Flutter**
 
-- 👨‍💻 All of my projects are available at [https://yasahiru.github.io/Portfolio/](https://yasahiru.github.io/Portfolio/)
+- 👨‍💻 All of my projects are available at [https://yasahiru.github.io/Portfolio/](https://yasahiru.github.io/Portfolioss/)
 
 - 📫 How to reach me **hamzalaoutmani5@gmail.com**
 
